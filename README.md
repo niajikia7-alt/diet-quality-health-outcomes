@@ -2,8 +2,6 @@
 
 A Python analysis of whether *what* countries eat, not just *how much*, is linked to obesity and life expectancy. It combines data from the UN Food and Agriculture Organization (FAOSTAT), the World Health Organization (WHO), and the Global Diet Quality Project.
 
-*Group final project for INFO 2950 (Introduction to Data Science), Cornell University (Fall 2026).*
-
 ## Research questions
 
 **Main question:** How are calorie availability and diet quality associated with life expectancy and noncommunicable-disease (NCD) outcomes across countries?
@@ -74,7 +72,6 @@ Python · pandas · NumPy · statsmodels · seaborn · Matplotlib · Jupyter / G
 
 Eric Yu · Nia Jikia · Christina Zhang
 
-**My contributions:** <!-- e.g., "Led the Hypothesis 2 interaction analysis and robustness checks; wrote the data description." -->
 
 ## Data license
 
