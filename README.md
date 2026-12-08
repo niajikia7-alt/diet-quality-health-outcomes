@@ -68,10 +68,6 @@ Python · pandas · NumPy · statsmodels · seaborn · Matplotlib · Jupyter / G
 - Years differ across the data sources, and matching them left only 62 countries for Hypothesis 2.
 - Income, healthcare access, and physical activity weren't controlled for.
 
-## Team
-
-Eric Yu · Nia Jikia · Christina Zhang
-
 
 ## Data license
 
