@@ -1,0 +1,63 @@
+ISO_Code,Country,Region,World_Bank_Income_Group,NCD_Protect,NCD_Risk,Adult_Obesity,Blood_Glucose,Hypertension,Premature_NCD_Mortality,ISO3,Protein_Supply,Life_Expectancy,WHO_Region
+AFG,Afghanistan,Asia Pacific,Low income,2.2,1.09,14.616194,8.0,35.3,30.8,AFG,61.8,63.0,Eastern Mediterranean
+BGD,Bangladesh,Asia Pacific,Lower middle income,2.87,1.48,2.720076,8.6,23.5,24.6,BGD,68.2,72.5,South-East Asia
+BIH,Bosnia and Herzegovina,Europe and Central Asia,Upper middle income,3.25,3.01,21.739858,9.6,46.9,21.4,BIH,110.8,76.9,Europe
+BRA,Brazil,Americas,Upper middle income,3.48,3.25,26.051122,7.4,47.9,17.4,BRA,104.6,75.0,Americas
+BWA,Botswana,Sub-Saharan Africa,Upper middle income,2.33,2.53,8.6699598,4.9,40.3,19.6,BWA,74.9,67.2,Africa
+CHE,Switzerland,Europe and Central Asia,High income,4.82,2.83,13.590065,6.9,26.4,8.6,CHE,103.0,83.3,Europe
+CHL,Chile,Americas,High income,4.12,3.26,34.422815,10.7,39.0,11.7,CHL,104.2,79.7,Americas
+CHN,China,Asia Pacific,Upper middle income,4.63,2.4,9.9819764,10.5,30.2,20.5,CHN,128.3,78.2,Western Pacific
+CMR,Cameroon,Sub-Saharan Africa,Lower middle income,3.08,1.56,9.5479771,4.5,34.8,22.4,CMR,72.4,63.2,Africa
+COD,DRC,Sub-Saharan Africa,Low income,2.87,1.26,4.1410804,4.2,32.7,26.8,COD,28.3,60.8,Africa
+COG,Congo,Sub-Saharan Africa,Lower middle income,2.65,1.56,6.2520556,5.7,38.0,25.6,COG,56.5,64.5,Africa
+COL,Colombia,Americas,Upper middle income,3.5,2.6,18.673339,7.6,31.1,11.1,COL,82.7,77.3,Americas
+CRI,Costa Rica,Americas,Upper middle income,3.41,3.41,25.567991,8.4,36.0,12.3,CRI,89.5,79.7,Americas
+DOM,Dominican Republic,Americas,Upper middle income,2.77,3.04,24.157026,7.8,49.0,20.1,DOM,86.8,73.6,Americas
+ECU,Ecuador,Americas,Upper middle income,4.14,2.12,23.711696,6.7,29.2,12.1,ECU,69.2,77.3,Americas
+EGY,Egypt,Middle East and North Africa,Lower middle income,3.06,1.6,30.638748,14.2,35.6,30.9,EGY,90.2,71.2,Eastern Mediterranean
+ETH,Ethiopia,Sub-Saharan Africa,Low income,2.8,0.74,1.3864807,4.0,24.5,16.8,ETH,79.7,66.2,Africa
+GAB,Gabon,Sub-Saharan Africa,Upper middle income,2.82,2.2,11.776191,7.9,36.0,24.4,GAB,85.3,67.2,Africa
+GHA,Ghana,Sub-Saharan Africa,Lower middle income,2.95,1.45,4.8007909,4.6,31.4,23.1,GHA,69.3,66.8,Africa
+GRC,Greece,Europe and Central Asia,High income,3.25,2.26,27.703589,9.5,36.5,14.9,GRC,109.3,80.4,Europe
+GTM,Guatemala,Americas,Upper middle income,4.49,3.27,23.33495,6.8,31.5,16.9,GTM,71.9,71.2,Americas
+HND,Honduras,Americas,Lower middle income,3.8,3.42,23.937659,6.5,33.2,17.3,HND,63.1,70.9,Americas
+IDN,Indonesia,Asia Pacific,Upper middle income,4.68,3.12,7.008253,6.6,35.9,25.0,IDN,77.8,71.0,Western Pacific
+IND,India,Asia Pacific,Lower middle income,3.35,1.49,5.7419013,7.9,31.6,26.0,IND,72.9,70.5,South-East Asia
+IRN,Iran,Middle East and North Africa,Upper middle income,3.88,1.98,18.808775,9.6,26.6,15.3,IRN,80.8,77.4,Eastern Mediterranean
+IRQ,Iraq,Middle East and North Africa,Upper middle income,4.37,3.4,31.229794,12.7,48.4,23.9,IRQ,71.4,73.0,Eastern Mediterranean
+ISR,Israel,Middle East and North Africa,High income,4.03,3.04,22.261594,7.6,33.0,10.0,ISR,134.8,82.5,Europe
+KEN,Kenya,Sub-Saharan Africa,Lower middle income,3.99,1.58,5.5691216,3.8,31.4,19.1,KEN,56.0,66.6,Africa
+KHM,Cambodia,Asia Pacific,Lower middle income,2.86,1.82,3.5712667,5.7,25.8,27.5,KHM,61.7,70.7,Western Pacific
+LAO,Lao PDR,Asia Pacific,Lower middle income,3.59,2.75,6.6483587,5.5,25.6,27.3,LAO,81.2,68.7,Western Pacific
+LBN,Lebanon,Middle East and North Africa,Lower middle income,3.17,1.22,29.387823,14.1,42.1,15.6,LBN,79.6,77.6,Eastern Mediterranean
+LBY,Libya,Middle East and North Africa,Upper middle income,3.41,2.85,25.322866,13.1,45.9,23.5,LBY,89.5,77.8,Eastern Mediterranean
+LKA,Sri Lanka,Asia Pacific,Lower middle income,4.22,1.57,7.0882209,7.3,34.4,23.1,LKA,69.4,76.4,South-East Asia
+MAR,Morocco,Middle East and North Africa,Lower middle income,3.82,1.95,13.162997,12.6,35.0,19.2,MAR,99.0,74.6,Eastern Mediterranean
+MDA,Moldova,Europe and Central Asia,Upper middle income,3.3,2.48,20.81555,8.4,49.3,34.6,MDA,91.1,71.0,Europe
+MEX,Mexico,Americas,Upper middle income,4.86,2.84,32.673028,9.7,32.8,18.3,MEX,99.4,74.3,Americas
+MMR,Myanmar,Asia Pacific,Lower middle income,3.11,1.86,5.8404606,5.9,35.2,27.7,MMR,79.3,69.2,South-East Asia
+MNG,Mongolia,Asia Pacific,Upper middle income,2.4,3.17,22.782946,9.7,45.0,32.4,MNG,131.2,73.2,Western Pacific
+MYS,Malaysia,Asia Pacific,Upper middle income,2.96,2.22,18.250281,10.2,40.5,24.1,MYS,92.5,73.8,Western Pacific
+NAM,Namibia,Sub-Saharan Africa,Upper middle income,2.82,3.17,10.75898,5.0,42.6,26.3,NAM,66.0,64.9,Africa
+NER,Niger,Sub-Saharan Africa,Low income,2.71,1.16,4.8631486,4.5,40.4,21.9,NER,91.2,59.3,Africa
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,2.71,2.01,8.4794581,4.4,33.0,19.6,NGA,58.1,61.6,Africa
+NIC,Nicaragua,Americas,Lower middle income,4.06,2.82,28.744113,7.2,34.5,14.4,NIC,74.9,76.4,Americas
+NPL,Nepal,Asia Pacific,Lower middle income,3.57,1.61,5.1328007,10.5,39.6,19.1,NPL,83.3,71.4,South-East Asia
+PAK,Pakistan,Asia Pacific,Lower middle income,3.18,1.38,21.048582,10.0,41.6,24.1,PAK,73.4,67.3,Eastern Mediterranean
+PER,Peru,Americas,Upper middle income,4.35,2.15,24.928442,6.4,22.8,10.9,PER,89.5,77.8,Americas
+PHL,Philippines,Asia Pacific,Lower middle income,3.91,3.22,7.5060464,5.5,34.7,29.3,PHL,77.1,69.9,Western Pacific
+PRY,Paraguay,Americas,Upper middle income,3.33,3.19,29.25556,6.8,61.6,23.2,PRY,71.1,71.8,Americas
+RUS,Russia,Europe and Central Asia,High income,3.24,2.88,16.58237,8.0,47.3,34.0,RUS,116.8,72.0,Europe
+SEN,Senegal,Sub-Saharan Africa,Lower middle income,3.61,1.67,4.6918377,4.9,37.3,21.4,SEN,69.6,67.7,Africa
+SRB,Serbia,Europe and Central Asia,Upper middle income,3.28,3.56,25.562751,8.7,49.9,25.6,SRB,134.3,75.1,Europe
+THA,Thailand,Asia Pacific,Upper middle income,3.57,3.22,12.93626,9.1,29.1,18.4,THA,68.1,77.1,South-East Asia
+TUN,Tunisia,Middle East and North Africa,Lower middle income,3.7,2.44,18.704958,11.7,34.5,15.0,TUN,105.3,76.5,Eastern Mediterranean
+TUR,Turkey,Europe and Central Asia,Upper middle income,4.32,2.05,21.908873,12.2,30.8,18.3,TUR,116.0,78.3,Europe
+UGA,Uganda,Sub-Saharan Africa,Low income,3.63,1.33,4.4771224,2.7,30.9,24.5,UGA,55.3,65.7,Africa
+UKR,Ukraine,Europe and Central Asia,Upper middle income,3.11,2.67,19.384474,8.3,44.5,36.4,UKR,89.2,67.7,Europe
+USA,United States of America,Americas,High income,3.92,3.46,39.566764,9.8,34.1,14.9,USA,122.4,77.5,Americas
+UZB,Uzbekistan,Europe and Central Asia,Lower middle income,3.93,3.71,28.282574,8.3,46.7,26.6,UZB,108.2,73.6,Europe
+VNM,Viet Nam,Asia Pacific,Lower middle income,4.41,2.63,2.2920776,4.7,32.9,26.0,VNM,99.1,72.9,Western Pacific
+YEM,Yemen,Middle East and North Africa,Low income,2.95,1.1,10.275646,8.4,29.1,28.8,YEM,50.7,66.9,Eastern Mediterranean
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,3.28,3.24,14.510666,7.7,43.8,30.8,ZAF,79.2,66.2,Africa
+ZWE,Zimbabwe,Sub-Saharan Africa,Lower middle income,3.45,1.51,6.0745273,4.0,36.9,33.6,ZWE,67.5,59.7,Africa

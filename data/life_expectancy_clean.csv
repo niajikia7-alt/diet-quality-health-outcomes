@@ -1,0 +1,741 @@
+ISO3,Country,WHO_Region,Year,Life_Expectancy
+CAF,Central African Republic,Africa,2022,28.9
+SOM,Somalia,Eastern Mediterranean,2022,51.6
+LSO,Lesotho,Africa,2022,55.7
+SWZ,Eswatini,Africa,2022,59.1
+TCD,Chad,Africa,2022,59.2
+NER,Niger,Africa,2022,59.3
+GNB,Guinea-Bissau,Africa,2022,59.6
+ZWE,Zimbabwe,Africa,2022,59.7
+MOZ,Mozambique,Africa,2022,59.8
+SSD,South Sudan,Africa,2022,59.8
+GUY,Guyana,Americas,2022,59.8
+COD,Democratic Republic of the Congo,Africa,2022,60.8
+SLE,Sierra Leone,Africa,2022,60.9
+GIN,Guinea,Africa,2022,61.0
+NGA,Nigeria,Africa,2022,61.6
+LBR,Liberia,Africa,2022,62.2
+MLI,Mali,Africa,2022,62.3
+GNQ,Equatorial Guinea,Africa,2022,62.6
+KIR,Kiribati,Western Pacific,2022,62.6
+AFG,Afghanistan,Eastern Mediterranean,2022,63.0
+TGO,Togo,Africa,2022,63.0
+BFA,Burkina Faso,Africa,2022,63.0
+MDG,Madagascar,Africa,2022,63.0
+MWI,Malawi,Africa,2022,63.2
+CMR,Cameroon,Africa,2022,63.2
+BEN,Benin,Africa,2022,63.6
+AGO,Angola,Africa,2022,63.6
+ZMB,Zambia,Africa,2022,63.6
+CIV,Cote d'Ivoire,Africa,2022,63.8
+HTI,Haiti,Americas,2022,64.4
+COG,Congo,Africa,2022,64.5
+ERI,Eritrea,Africa,2022,64.6
+BDI,Burundi,Africa,2022,64.7
+NAM,Namibia,Africa,2022,64.9
+FSM,Micronesia (Federated States of),Western Pacific,2022,65.0
+GMB,Gambia,Africa,2022,65.3
+UGA,Uganda,Africa,2022,65.7
+SLB,Solomon Islands,Western Pacific,2022,65.7
+DJI,Djibouti,Eastern Mediterranean,2022,66.1
+ETH,Ethiopia,Africa,2022,66.2
+ZAF,South Africa,Africa,2022,66.2
+KEN,Kenya,Africa,2022,66.6
+GHA,Ghana,Africa,2022,66.8
+YEM,Yemen,Eastern Mediterranean,2022,66.9
+GAB,Gabon,Africa,2022,67.2
+TZA,United Republic of Tanzania,Africa,2022,67.2
+BWA,Botswana,Africa,2022,67.2
+PAK,Pakistan,Eastern Mediterranean,2022,67.3
+VUT,Vanuatu,Western Pacific,2022,67.4
+PNG,Papua New Guinea,Western Pacific,2022,67.5
+UKR,Ukraine,Europe,2022,67.7
+SEN,Senegal,Africa,2022,67.7
+SDN,Sudan,Eastern Mediterranean,2022,68.1
+RWA,Rwanda,Africa,2022,68.2
+TLS,Timor-Leste,South-East Asia,2022,68.4
+TKM,Turkmenistan,Europe,2022,68.6
+TTO,Trinidad and Tobago,Americas,2022,68.6
+LAO,Lao People's Democratic Republic,Western Pacific,2022,68.7
+COM,Comoros,Africa,2022,68.9
+MMR,Myanmar,South-East Asia,2022,69.2
+MRT,Mauritania,Africa,2022,69.8
+PHL,Philippines,Western Pacific,2022,69.9
+IND,India,South-East Asia,2022,70.5
+KHM,Cambodia,Western Pacific,2022,70.7
+HND,Honduras,Americas,2022,70.9
+IDN,Indonesia,Western Pacific,2022,71.0
+MDA,Republic of Moldova,Europe,2022,71.0
+EGY,Egypt,Eastern Mediterranean,2022,71.2
+PRK,Democratic People's Republic of Korea,South-East Asia,2022,71.2
+GTM,Guatemala,Americas,2022,71.2
+NPL,Nepal,South-East Asia,2022,71.4
+FJI,Fiji,Western Pacific,2022,71.4
+BOL,Bolivia (Plurinational State of),Americas,2022,71.5
+VCT,Saint Vincent and the Grenadines,Americas,2022,71.7
+BLZ,Belize,Americas,2022,71.7
+PRY,Paraguay,Americas,2022,71.8
+STP,Sao Tome and Principe,Africa,2022,72.0
+LCA,Saint Lucia,Americas,2022,72.0
+RUS,Russian Federation,Europe,2022,72.0
+JAM,Jamaica,Americas,2022,72.1
+VEN,Venezuela (Bolivarian Republic of),Americas,2022,72.3
+BGD,Bangladesh,South-East Asia,2022,72.5
+GEO,Georgia,Europe,2022,72.6
+VNM,Viet Nam,Western Pacific,2022,72.9
+IRQ,Iraq,Eastern Mediterranean,2022,73.0
+WSM,Samoa,Western Pacific,2022,73.0
+SLV,El Salvador,Americas,2022,73.1
+MUS,Mauritius,Africa,2022,73.1
+SUR,Suriname,Americas,2022,73.1
+MNG,Mongolia,Western Pacific,2022,73.2
+GRD,Grenada,Americas,2022,73.3
+DOM,Dominican Republic,Americas,2022,73.6
+SYR,Syrian Arab Republic,Eastern Mediterranean,2022,73.6
+UZB,Uzbekistan,Europe,2022,73.6
+BLR,Belarus,Europe,2022,73.8
+TON,Tonga,Western Pacific,2022,73.8
+MYS,Malaysia,Western Pacific,2022,73.8
+BHS,Bahamas,Americas,2022,74.0
+BGR,Bulgaria,Europe,2022,74.0
+MEX,Mexico,Americas,2022,74.3
+SYC,Seychelles,Africa,2022,74.4
+KAZ,Kazakhstan,Europe,2022,74.4
+TJK,Tajikistan,Europe,2022,74.5
+MAR,Morocco,Eastern Mediterranean,2022,74.6
+LVA,Latvia,Europe,2022,74.6
+CPV,Cabo Verde,Africa,2022,74.8
+BTN,Bhutan,South-East Asia,2022,74.9
+KGZ,Kyrgyzstan,Europe,2022,74.9
+AZE,Azerbaijan,Europe,2022,74.9
+BRA,Brazil,Americas,2022,75.0
+ROU,Romania,Europe,2022,75.0
+SRB,Serbia,Europe,2022,75.1
+ARM,Armenia,Europe,2022,75.5
+LTU,Lithuania,Europe,2022,75.7
+MNE,Montenegro,Europe,2022,75.7
+ARG,Argentina,Americas,2022,75.9
+URY,Uruguay,Americas,2022,76.0
+HUN,Hungary,Europe,2022,76.0
+MKD,North Macedonia,Europe,2022,76.1
+NIC,Nicaragua,Americas,2022,76.4
+LKA,Sri Lanka,South-East Asia,2022,76.4
+TUN,Tunisia,Eastern Mediterranean,2022,76.5
+BRN,Brunei Darussalam,Western Pacific,2022,76.7
+DZA,Algeria,Africa,2022,76.8
+CUB,Cuba,Americas,2022,76.9
+BIH,Bosnia and Herzegovina,Europe,2022,76.9
+SVK,Slovakia,Europe,2022,76.9
+POL,Poland,Europe,2022,76.9
+THA,Thailand,South-East Asia,2022,77.1
+ECU,Ecuador,Americas,2022,77.3
+COL,Colombia,Americas,2022,77.3
+IRN,Iran (Islamic Republic of),Eastern Mediterranean,2022,77.4
+PSE,"occupied Palestinian territory, including east Jerusalem",Eastern Mediterranean,2022,77.5
+USA,United States of America,Americas,2022,77.5
+LBN,Lebanon,Eastern Mediterranean,2022,77.6
+BRB,Barbados,Americas,2022,77.6
+SAU,Saudi Arabia,Eastern Mediterranean,2022,77.6
+HRV,Croatia,Europe,2022,77.7
+LBY,Libya,Eastern Mediterranean,2022,77.8
+PER,Peru,Americas,2022,77.8
+ATG,Antigua and Barbuda,Americas,2022,78.0
+ALB,Albania,Europe,2022,78.1
+EST,Estonia,Europe,2022,78.1
+CHN,China,Western Pacific,2022,78.2
+TUR,Türkiye,Europe,2022,78.3
+OMN,Oman,Eastern Mediterranean,2022,78.4
+PAN,Panama,Americas,2022,78.4
+PRI,Puerto Rico,Americas,2022,78.9
+CZE,Czechia,Europe,2022,78.9
+MDV,Maldives,South-East Asia,2022,79.1
+BHR,Bahrain,Eastern Mediterranean,2022,79.2
+GBR,United Kingdom of Great Britain and Northern Ireland,Europe,2022,79.4
+CRI,Costa Rica,Americas,2022,79.7
+CHL,Chile,Americas,2022,79.7
+QAT,Qatar,Eastern Mediterranean,2022,80.2
+GRC,Greece,Europe,2022,80.4
+DEU,Germany,Europe,2022,80.5
+NZL,New Zealand,Western Pacific,2022,80.6
+SVN,Slovenia,Europe,2022,80.9
+CAN,Canada,Americas,2022,80.9
+FIN,Finland,Europe,2022,81.0
+KWT,Kuwait,Eastern Mediterranean,2022,81.1
+DNK,Denmark,Europe,2022,81.1
+PRT,Portugal,Europe,2022,81.2
+BEL,Belgium,Europe,2022,81.3
+AUT,Austria,Europe,2022,81.3
+NLD,Netherlands (Kingdom of the),Europe,2022,81.4
+ARE,United Arab Emirates,Eastern Mediterranean,2022,81.5
+CYP,Cyprus,Europe,2022,81.7
+IRL,Ireland,Europe,2022,81.7
+FRA,France,Europe,2022,81.9
+ISL,Iceland,Europe,2022,82.1
+NOR,Norway,Europe,2022,82.2
+MLT,Malta,Europe,2022,82.3
+ITA,Italy,Europe,2022,82.3
+AUS,Australia,Western Pacific,2022,82.4
+JOR,Jordan,Eastern Mediterranean,2022,82.5
+ISR,Israel,Europe,2022,82.5
+ESP,Spain,Europe,2022,82.6
+SWE,Sweden,Europe,2022,82.7
+KOR,Republic of Korea,Western Pacific,2022,82.8
+SGP,Singapore,Western Pacific,2022,82.9
+CHE,Switzerland,Europe,2022,83.3
+LUX,Luxembourg,Europe,2022,83.4
+JPN,Japan,Western Pacific,2022,83.8
+CAF,Central African Republic,Africa,2021,45.0
+LSO,Lesotho,Africa,2021,51.4
+SOM,Somalia,Eastern Mediterranean,2021,53.4
+SWZ,Eswatini,Africa,2021,54.5
+ZWE,Zimbabwe,Africa,2021,57.8
+MOZ,Mozambique,Africa,2021,57.9
+SSD,South Sudan,Africa,2021,58.9
+GNB,Guinea-Bissau,Africa,2021,58.9
+NER,Niger,Africa,2021,59.4
+TCD,Chad,Africa,2021,59.4
+AFG,Afghanistan,Eastern Mediterranean,2021,60.3
+GIN,Guinea,Africa,2021,60.4
+SLE,Sierra Leone,Africa,2021,60.5
+GUY,Guyana,Americas,2021,60.9
+COD,Democratic Republic of the Congo,Africa,2021,61.0
+NGA,Nigeria,Africa,2021,61.6
+GNQ,Equatorial Guinea,Africa,2021,61.9
+LBR,Liberia,Africa,2021,62.0
+MWI,Malawi,Africa,2021,62.0
+MLI,Mali,Africa,2021,62.0
+ZAF,South Africa,Africa,2021,62.1
+CMR,Cameroon,Africa,2021,62.3
+ZMB,Zambia,Africa,2021,62.3
+HTI,Haiti,Americas,2021,62.5
+NAM,Namibia,Africa,2021,62.5
+MDG,Madagascar,Africa,2021,62.6
+BFA,Burkina Faso,Africa,2021,62.7
+TGO,Togo,Africa,2021,62.9
+BEN,Benin,Africa,2021,63.3
+AGO,Angola,Africa,2021,63.4
+CIV,Cote d'Ivoire,Africa,2021,63.4
+COG,Congo,Africa,2021,63.8
+ERI,Eritrea,Africa,2021,63.9
+BDI,Burundi,Africa,2021,64.2
+KIR,Kiribati,Western Pacific,2021,64.5
+GMB,Gambia,Africa,2021,64.6
+KEN,Kenya,Africa,2021,64.9
+DJI,Djibouti,Eastern Mediterranean,2021,65.0
+UGA,Uganda,Africa,2021,65.1
+ETH,Ethiopia,Africa,2021,65.2
+SLB,Solomon Islands,Western Pacific,2021,65.2
+BWA,Botswana,Africa,2021,65.2
+GAB,Gabon,Africa,2021,65.7
+PAK,Pakistan,Eastern Mediterranean,2021,66.0
+PNG,Papua New Guinea,Western Pacific,2021,66.1
+GHA,Ghana,Africa,2021,66.1
+IDN,Indonesia,Western Pacific,2021,66.4
+YEM,Yemen,Eastern Mediterranean,2021,66.5
+TZA,United Republic of Tanzania,Africa,2021,66.6
+PHL,Philippines,Western Pacific,2021,66.7
+SEN,Senegal,Africa,2021,66.9
+FJI,Fiji,Western Pacific,2021,67.0
+VUT,Vanuatu,Western Pacific,2021,67.3
+HND,Honduras,Americas,2021,67.4
+RWA,Rwanda,Africa,2021,67.5
+BOL,Bolivia (Plurinational State of),Americas,2021,67.5
+MMR,Myanmar,South-East Asia,2021,67.7
+GTM,Guatemala,Americas,2021,67.8
+PRY,Paraguay,Americas,2021,67.8
+TLS,Timor-Leste,South-East Asia,2021,68.1
+COM,Comoros,Africa,2021,68.1
+IND,India,South-East Asia,2021,68.1
+SDN,Sudan,Eastern Mediterranean,2021,68.2
+TKM,Turkmenistan,Europe,2021,68.2
+FSM,Micronesia (Federated States of),Western Pacific,2021,68.3
+LAO,Lao People's Democratic Republic,Western Pacific,2021,68.4
+MDA,Republic of Moldova,Europe,2021,68.6
+EGY,Egypt,Eastern Mediterranean,2021,68.8
+MRT,Mauritania,Africa,2021,69.2
+SUR,Suriname,Americas,2021,69.2
+KHM,Cambodia,Western Pacific,2021,69.6
+NPL,Nepal,South-East Asia,2021,69.7
+TTO,Trinidad and Tobago,Americas,2021,70.0
+IRQ,Iraq,Eastern Mediterranean,2021,70.0
+RUS,Russian Federation,Europe,2021,70.0
+KAZ,Kazakhstan,Europe,2021,70.2
+MEX,Mexico,Americas,2021,70.2
+SLV,El Salvador,Americas,2021,70.4
+BHS,Bahamas,Americas,2021,70.9
+PER,Peru,Americas,2021,70.9
+UKR,Ukraine,Europe,2021,70.9
+BLZ,Belize,Americas,2021,71.0
+VEN,Venezuela (Bolivarian Republic of),Americas,2021,71.2
+MNG,Mongolia,Western Pacific,2021,71.2
+BGR,Bulgaria,Europe,2021,71.3
+LCA,Saint Lucia,Americas,2021,71.4
+GEO,Georgia,Europe,2021,71.5
+TJK,Tajikistan,Europe,2021,71.9
+VCT,Saint Vincent and the Grenadines,Americas,2021,72.0
+JAM,Jamaica,Americas,2021,72.1
+LBY,Libya,Eastern Mediterranean,2021,72.1
+AZE,Azerbaijan,Europe,2021,72.1
+MYS,Malaysia,Western Pacific,2021,72.1
+BGD,Bangladesh,South-East Asia,2021,72.2
+STP,Sao Tome and Principe,Africa,2021,72.2
+KGZ,Kyrgyzstan,Europe,2021,72.2
+PRK,Democratic People's Republic of Korea,South-East Asia,2021,72.3
+BRA,Brazil,Americas,2021,72.4
+GRD,Grenada,Americas,2021,72.6
+DOM,Dominican Republic,Americas,2021,72.7
+ROU,Romania,Europe,2021,72.7
+TON,Tonga,Western Pacific,2021,72.8
+NIC,Nicaragua,Americas,2021,72.8
+SRB,Serbia,Europe,2021,72.8
+SYR,Syrian Arab Republic,Eastern Mediterranean,2021,72.9
+MKD,North Macedonia,Europe,2021,73.0
+MUS,Mauritius,Africa,2021,73.1
+BLR,Belarus,Europe,2021,73.1
+LVA,Latvia,Europe,2021,73.2
+ARM,Armenia,Europe,2021,73.3
+CUB,Cuba,Americas,2021,73.3
+SYC,Seychelles,Africa,2021,73.5
+UZB,Uzbekistan,Europe,2021,73.6
+WSM,Samoa,Western Pacific,2021,73.9
+VNM,Viet Nam,Western Pacific,2021,74.0
+CPV,Cabo Verde,Africa,2021,74.0
+ARG,Argentina,Americas,2021,74.0
+LTU,Lithuania,Europe,2021,74.1
+HUN,Hungary,Europe,2021,74.2
+COL,Colombia,Americas,2021,74.3
+MNE,Montenegro,Europe,2021,74.4
+IRN,Iran (Islamic Republic of),Eastern Mediterranean,2021,74.5
+PSE,"occupied Palestinian territory, including east Jerusalem",Eastern Mediterranean,2021,74.5
+SVK,Slovakia,Europe,2021,74.5
+DZA,Algeria,Africa,2021,74.7
+BIH,Bosnia and Herzegovina,Europe,2021,74.8
+MAR,Morocco,Eastern Mediterranean,2021,74.9
+URY,Uruguay,Americas,2021,74.9
+ECU,Ecuador,Americas,2021,75.1
+POL,Poland,Europe,2021,75.2
+BTN,Bhutan,South-East Asia,2021,75.3
+LBN,Lebanon,Eastern Mediterranean,2021,75.8
+ATG,Antigua and Barbuda,Americas,2021,76.3
+USA,United States of America,Americas,2021,76.4
+LKA,Sri Lanka,South-East Asia,2021,76.5
+HRV,Croatia,Europe,2021,76.6
+TUR,Türkiye,Europe,2021,76.6
+ALB,Albania,Europe,2021,76.7
+OMN,Oman,Eastern Mediterranean,2021,76.8
+BRN,Brunei Darussalam,Western Pacific,2021,76.8
+SAU,Saudi Arabia,Eastern Mediterranean,2021,76.8
+TUN,Tunisia,Eastern Mediterranean,2021,76.8
+PAN,Panama,Americas,2021,77.0
+BRB,Barbados,Americas,2021,77.1
+CZE,Czechia,Europe,2021,77.1
+EST,Estonia,Europe,2021,77.2
+THA,Thailand,South-East Asia,2021,77.4
+BHR,Bahrain,Eastern Mediterranean,2021,78.4
+CRI,Costa Rica,Americas,2021,78.4
+CHN,China,Western Pacific,2021,78.5
+PRI,Puerto Rico,Americas,2021,79.0
+MDV,Maldives,South-East Asia,2021,79.3
+CHL,Chile,Americas,2021,79.3
+QAT,Qatar,Eastern Mediterranean,2021,80.0
+GRC,Greece,Europe,2021,80.0
+SVN,Slovenia,Europe,2021,80.2
+GBR,United Kingdom of Great Britain and Northern Ireland,Europe,2021,80.3
+ARE,United Arab Emirates,Eastern Mediterranean,2021,80.5
+DEU,Germany,Europe,2021,80.6
+AUT,Austria,Europe,2021,81.0
+PRT,Portugal,Europe,2021,81.1
+NLD,Netherlands (Kingdom of the),Europe,2021,81.1
+KWT,Kuwait,Eastern Mediterranean,2021,81.3
+CAN,Canada,Americas,2021,81.3
+DNK,Denmark,Europe,2021,81.3
+NZL,New Zealand,Western Pacific,2021,81.3
+BEL,Belgium,Europe,2021,81.4
+IRL,Ireland,Europe,2021,81.5
+FIN,Finland,Europe,2021,81.5
+CYP,Cyprus,Europe,2021,81.6
+MLT,Malta,Europe,2021,81.9
+JOR,Jordan,Eastern Mediterranean,2021,82.1
+ITA,Italy,Europe,2021,82.1
+FRA,France,Europe,2021,82.1
+ISL,Iceland,Europe,2021,82.3
+ISR,Israel,Europe,2021,82.3
+SWE,Sweden,Europe,2021,82.7
+ESP,Spain,Europe,2021,82.7
+NOR,Norway,Europe,2021,82.8
+LUX,Luxembourg,Europe,2021,83.0
+AUS,Australia,Western Pacific,2021,83.1
+CHE,Switzerland,Europe,2021,83.3
+SGP,Singapore,Western Pacific,2021,83.3
+KOR,Republic of Korea,Western Pacific,2021,83.8
+JPN,Japan,Western Pacific,2021,84.3
+CAF,Central African Republic,Africa,2020,49.9
+LSO,Lesotho,Africa,2020,53.8
+SOM,Somalia,Eastern Mediterranean,2020,54.0
+SWZ,Eswatini,Africa,2020,57.5
+SSD,South Sudan,Africa,2020,58.4
+TCD,Chad,Africa,2020,58.8
+NER,Niger,Africa,2020,58.9
+GNB,Guinea-Bissau,Africa,2020,59.3
+MOZ,Mozambique,Africa,2020,59.5
+ZWE,Zimbabwe,Africa,2020,60.0
+SLE,Sierra Leone,Africa,2020,60.2
+GIN,Guinea,Africa,2020,60.5
+AFG,Afghanistan,Eastern Mediterranean,2020,60.9
+COD,Democratic Republic of the Congo,Africa,2020,61.2
+NGA,Nigeria,Africa,2020,61.4
+MLI,Mali,Africa,2020,61.6
+LBR,Liberia,Africa,2020,62.2
+KIR,Kiribati,Western Pacific,2020,62.2
+GNQ,Equatorial Guinea,Africa,2020,62.5
+GUY,Guyana,Americas,2020,62.5
+CMR,Cameroon,Africa,2020,62.6
+BFA,Burkina Faso,Africa,2020,62.6
+MDG,Madagascar,Africa,2020,63.0
+CIV,Cote d'Ivoire,Africa,2020,63.2
+BEN,Benin,Africa,2020,63.3
+ZMB,Zambia,Africa,2020,63.3
+MWI,Malawi,Africa,2020,63.5
+TGO,Togo,Africa,2020,63.6
+HTI,Haiti,Americas,2020,63.9
+AGO,Angola,Africa,2020,64.0
+BDI,Burundi,Africa,2020,64.2
+COG,Congo,Africa,2020,64.5
+ERI,Eritrea,Africa,2020,64.9
+GMB,Gambia,Africa,2020,65.3
+ZAF,South Africa,Africa,2020,65.3
+UGA,Uganda,Africa,2020,65.7
+DJI,Djibouti,Eastern Mediterranean,2020,65.7
+SLB,Solomon Islands,Western Pacific,2020,66.0
+PAK,Pakistan,Eastern Mediterranean,2020,66.1
+NAM,Namibia,Africa,2020,66.3
+GHA,Ghana,Africa,2020,66.5
+ARM,Armenia,Europe,2020,66.5
+FSM,Micronesia (Federated States of),Western Pacific,2020,66.6
+YEM,Yemen,Eastern Mediterranean,2020,66.8
+GAB,Gabon,Africa,2020,66.9
+TZA,United Republic of Tanzania,Africa,2020,67.1
+PNG,Papua New Guinea,Western Pacific,2020,67.4
+KEN,Kenya,Africa,2020,67.5
+SEN,Senegal,Africa,2020,67.7
+ETH,Ethiopia,Africa,2020,67.8
+SDN,Sudan,Eastern Mediterranean,2020,68.0
+VUT,Vanuatu,Western Pacific,2020,68.1
+FJI,Fiji,Western Pacific,2020,68.1
+TKM,Turkmenistan,Europe,2020,68.2
+RWA,Rwanda,Africa,2020,68.2
+BOL,Bolivia (Plurinational State of),Americas,2020,68.4
+COM,Comoros,Africa,2020,69.2
+TLS,Timor-Leste,South-East Asia,2020,69.3
+LAO,Lao People's Democratic Republic,Western Pacific,2020,69.3
+MMR,Myanmar,South-East Asia,2020,69.4
+WSM,Samoa,Western Pacific,2020,69.4
+BHS,Bahamas,Americas,2020,69.5
+MRT,Mauritania,Africa,2020,69.6
+MDA,Republic of Moldova,Europe,2020,69.6
+GTM,Guatemala,Americas,2020,69.8
+EGY,Egypt,Eastern Mediterranean,2020,69.9
+BWA,Botswana,Africa,2020,70.2
+IND,India,South-East Asia,2020,70.3
+MEX,Mexico,Americas,2020,70.3
+PHL,Philippines,Western Pacific,2020,70.4
+NPL,Nepal,South-East Asia,2020,70.6
+IRQ,Iraq,Eastern Mediterranean,2020,70.6
+AZE,Azerbaijan,Europe,2020,70.6
+TJK,Tajikistan,Europe,2020,70.7
+IDN,Indonesia,Western Pacific,2020,70.9
+SLV,El Salvador,Americas,2020,70.9
+TON,Tonga,Western Pacific,2020,71.0
+KHM,Cambodia,Western Pacific,2020,71.3
+KAZ,Kazakhstan,Europe,2020,71.3
+RUS,Russian Federation,Europe,2020,71.4
+KGZ,Kyrgyzstan,Europe,2020,71.5
+SUR,Suriname,Americas,2020,71.6
+LBY,Libya,Eastern Mediterranean,2020,72.0
+PER,Peru,Americas,2020,72.1
+TTO,Trinidad and Tobago,Americas,2020,72.2
+BLZ,Belize,Americas,2020,72.3
+DOM,Dominican Republic,Americas,2020,72.3
+VCT,Saint Vincent and the Grenadines,Americas,2020,72.4
+UKR,Ukraine,Europe,2020,72.4
+HND,Honduras,Americas,2020,72.6
+PRY,Paraguay,Americas,2020,72.6
+UZB,Uzbekistan,Europe,2020,72.7
+VEN,Venezuela (Bolivarian Republic of),Americas,2020,72.8
+SYR,Syrian Arab Republic,Eastern Mediterranean,2020,72.9
+BLR,Belarus,Europe,2020,72.9
+STP,Sao Tome and Principe,Africa,2020,73.0
+BGD,Bangladesh,South-East Asia,2020,73.1
+PRK,Democratic People's Republic of Korea,South-East Asia,2020,73.2
+JAM,Jamaica,Americas,2020,73.2
+SYC,Seychelles,Africa,2020,73.2
+NIC,Nicaragua,Americas,2020,73.3
+GEO,Georgia,Europe,2020,73.4
+MUS,Mauritius,Africa,2020,73.4
+GRD,Grenada,Americas,2020,73.5
+MNG,Mongolia,Western Pacific,2020,73.5
+BGR,Bulgaria,Europe,2020,73.5
+LCA,Saint Lucia,Americas,2020,73.6
+ECU,Ecuador,Americas,2020,74.0
+ROU,Romania,Europe,2020,74.0
+BRA,Brazil,Americas,2020,74.2
+SRB,Serbia,Europe,2020,74.4
+MKD,North Macedonia,Europe,2020,74.4
+VNM,Viet Nam,Western Pacific,2020,74.6
+CPV,Cabo Verde,Africa,2020,74.7
+MAR,Morocco,Eastern Mediterranean,2020,74.8
+BTN,Bhutan,South-East Asia,2020,74.9
+MNE,Montenegro,Europe,2020,74.9
+LTU,Lithuania,Europe,2020,74.9
+IRN,Iran (Islamic Republic of),Eastern Mediterranean,2020,74.9
+DZA,Algeria,Africa,2020,75.2
+LVA,Latvia,Europe,2020,75.5
+HUN,Hungary,Europe,2020,75.6
+MYS,Malaysia,Western Pacific,2020,75.6
+ATG,Antigua and Barbuda,Americas,2020,75.9
+ARG,Argentina,Americas,2020,76.0
+COL,Colombia,Americas,2020,76.1
+POL,Poland,Europe,2020,76.2
+PSE,"occupied Palestinian territory, including east Jerusalem",Eastern Mediterranean,2020,76.3
+TUN,Tunisia,Eastern Mediterranean,2020,76.4
+BIH,Bosnia and Herzegovina,Europe,2020,76.7
+SAU,Saudi Arabia,Eastern Mediterranean,2020,76.8
+SVK,Slovakia,Europe,2020,76.9
+USA,United States of America,Americas,2020,76.9
+ALB,Albania,Europe,2020,77.0
+PAN,Panama,Americas,2020,77.0
+TUR,Türkiye,Europe,2020,77.2
+BRN,Brunei Darussalam,Western Pacific,2020,77.3
+OMN,Oman,Eastern Mediterranean,2020,77.4
+CUB,Cuba,Americas,2020,77.4
+HRV,Croatia,Europe,2020,77.5
+URY,Uruguay,Americas,2020,77.7
+LBN,Lebanon,Eastern Mediterranean,2020,77.9
+BRB,Barbados,Americas,2020,78.0
+JOR,Jordan,Eastern Mediterranean,2020,78.1
+THA,Thailand,South-East Asia,2020,78.1
+CZE,Czechia,Europe,2020,78.1
+PRI,Puerto Rico,Americas,2020,78.4
+BHR,Bahrain,Eastern Mediterranean,2020,78.5
+LKA,Sri Lanka,South-East Asia,2020,78.5
+EST,Estonia,Europe,2020,78.6
+CHN,China,Western Pacific,2020,78.6
+MDV,Maldives,South-East Asia,2020,79.1
+QAT,Qatar,Eastern Mediterranean,2020,79.2
+CHL,Chile,Americas,2020,80.1
+CRI,Costa Rica,Americas,2020,80.2
+GBR,United Kingdom of Great Britain and Northern Ireland,Europe,2020,80.2
+SVN,Slovenia,Europe,2020,80.3
+BEL,Belgium,Europe,2020,80.5
+DEU,Germany,Europe,2020,80.8
+KWT,Kuwait,Eastern Mediterranean,2020,81.0
+GRC,Greece,Europe,2020,81.0
+PRT,Portugal,Europe,2020,81.0
+AUT,Austria,Europe,2020,81.1
+DNK,Denmark,Europe,2020,81.4
+CAN,Canada,Americas,2020,81.4
+NLD,Netherlands (Kingdom of the),Europe,2020,81.4
+FIN,Finland,Europe,2020,81.5
+ARE,United Arab Emirates,Eastern Mediterranean,2020,81.6
+CYP,Cyprus,Europe,2020,81.7
+IRL,Ireland,Europe,2020,81.8
+ITA,Italy,Europe,2020,81.8
+ESP,Spain,Europe,2020,81.9
+MLT,Malta,Europe,2020,82.0
+SWE,Sweden,Europe,2020,82.0
+FRA,France,Europe,2020,82.0
+NZL,New Zealand,Western Pacific,2020,82.3
+ISL,Iceland,Europe,2020,82.5
+ISR,Israel,Europe,2020,82.5
+LUX,Luxembourg,Europe,2020,82.8
+NOR,Norway,Europe,2020,82.8
+CHE,Switzerland,Europe,2020,82.8
+AUS,Australia,Western Pacific,2020,83.4
+KOR,Republic of Korea,Western Pacific,2020,83.8
+SGP,Singapore,Western Pacific,2020,84.0
+JPN,Japan,Western Pacific,2020,84.4
+CAF,Central African Republic,Africa,2019,42.2
+LSO,Lesotho,Africa,2019,53.2
+SOM,Somalia,Eastern Mediterranean,2019,55.3
+SWZ,Eswatini,Africa,2019,57.1
+MOZ,Mozambique,Africa,2019,59.4
+TCD,Chad,Africa,2019,59.5
+GNB,Guinea-Bissau,Africa,2019,59.6
+SSD,South Sudan,Africa,2019,59.7
+ZWE,Zimbabwe,Africa,2019,60.0
+NER,Niger,Africa,2019,60.2
+SLE,Sierra Leone,Africa,2019,60.5
+GIN,Guinea,Africa,2019,61.1
+COD,Democratic Republic of the Congo,Africa,2019,61.5
+AFG,Afghanistan,Eastern Mediterranean,2019,61.8
+KIR,Kiribati,Western Pacific,2019,62.3
+GNQ,Equatorial Guinea,Africa,2019,62.4
+MLI,Mali,Africa,2019,62.5
+CMR,Cameroon,Africa,2019,62.6
+NGA,Nigeria,Africa,2019,62.6
+LBR,Liberia,Africa,2019,62.8
+BFA,Burkina Faso,Africa,2019,62.9
+ZMB,Zambia,Africa,2019,63.2
+TGO,Togo,Africa,2019,63.5
+CIV,Cote d'Ivoire,Africa,2019,63.6
+COG,Congo,Africa,2019,63.7
+MWI,Malawi,Africa,2019,63.7
+BEN,Benin,Africa,2019,63.8
+HTI,Haiti,Americas,2019,64.0
+NAM,Namibia,Africa,2019,64.0
+GUY,Guyana,Americas,2019,64.2
+MDG,Madagascar,Africa,2019,64.3
+AGO,Angola,Africa,2019,64.4
+ERI,Eritrea,Africa,2019,64.5
+BDI,Burundi,Africa,2019,64.7
+DJI,Djibouti,Eastern Mediterranean,2019,65.6
+SLB,Solomon Islands,Western Pacific,2019,65.6
+GMB,Gambia,Africa,2019,65.7
+ZAF,South Africa,Africa,2019,65.7
+UGA,Uganda,Africa,2019,65.8
+GAB,Gabon,Africa,2019,65.9
+FSM,Micronesia (Federated States of),Western Pacific,2019,66.2
+GHA,Ghana,Africa,2019,66.4
+PAK,Pakistan,Eastern Mediterranean,2019,66.9
+YEM,Yemen,Eastern Mediterranean,2019,66.9
+PNG,Papua New Guinea,Western Pacific,2019,67.0
+TZA,United Republic of Tanzania,Africa,2019,67.0
+BWA,Botswana,Africa,2019,67.0
+KEN,Kenya,Africa,2019,67.0
+VUT,Vanuatu,Western Pacific,2019,67.3
+RWA,Rwanda,Africa,2019,68.1
+SEN,Senegal,Africa,2019,68.3
+FJI,Fiji,Western Pacific,2019,68.3
+ETH,Ethiopia,Africa,2019,68.4
+COM,Comoros,Africa,2019,68.5
+TKM,Turkmenistan,Europe,2019,68.6
+LAO,Lao People's Democratic Republic,Western Pacific,2019,68.8
+SDN,Sudan,Eastern Mediterranean,2019,69.0
+TLS,Timor-Leste,South-East Asia,2019,69.0
+MMR,Myanmar,South-East Asia,2019,69.1
+WSM,Samoa,Western Pacific,2019,69.9
+MRT,Mauritania,Africa,2019,70.2
+PHL,Philippines,Western Pacific,2019,70.3
+MDA,Republic of Moldova,Europe,2019,70.5
+IND,India,South-East Asia,2019,70.5
+KHM,Cambodia,Western Pacific,2019,70.7
+NPL,Nepal,South-East Asia,2019,71.1
+TTO,Trinidad and Tobago,Americas,2019,71.2
+EGY,Egypt,Eastern Mediterranean,2019,71.2
+GTM,Guatemala,Americas,2019,71.4
+SUR,Suriname,Americas,2019,71.7
+IDN,Indonesia,Western Pacific,2019,72.0
+BHS,Bahamas,Americas,2019,72.0
+SYR,Syrian Arab Republic,Eastern Mediterranean,2019,72.2
+HND,Honduras,Americas,2019,72.2
+MNG,Mongolia,Western Pacific,2019,72.4
+PRK,Democratic People's Republic of Korea,South-East Asia,2019,72.5
+TON,Tonga,Western Pacific,2019,72.5
+VCT,Saint Vincent and the Grenadines,Americas,2019,72.7
+STP,Sao Tome and Principe,Africa,2019,72.7
+BLZ,Belize,Americas,2019,72.7
+TJK,Tajikistan,Europe,2019,72.8
+IRQ,Iraq,Eastern Mediterranean,2019,73.0
+VEN,Venezuela (Bolivarian Republic of),Americas,2019,73.0
+SYC,Seychelles,Africa,2019,73.0
+UKR,Ukraine,Europe,2019,73.0
+KAZ,Kazakhstan,Europe,2019,73.2
+RUS,Russian Federation,Europe,2019,73.2
+BOL,Bolivia (Plurinational State of),Americas,2019,73.3
+BGD,Bangladesh,South-East Asia,2019,73.4
+DOM,Dominican Republic,Americas,2019,73.4
+LBY,Libya,Eastern Mediterranean,2019,73.4
+KGZ,Kyrgyzstan,Europe,2019,73.4
+SLV,El Salvador,Americas,2019,73.5
+PRY,Paraguay,Americas,2019,73.5
+LCA,Saint Lucia,Americas,2019,73.6
+JAM,Jamaica,Americas,2019,73.9
+MUS,Mauritius,Africa,2019,74.0
+GEO,Georgia,Europe,2019,74.1
+MAR,Morocco,Eastern Mediterranean,2019,74.2
+BLR,Belarus,Europe,2019,74.2
+MYS,Malaysia,Western Pacific,2019,74.3
+VNM,Viet Nam,Western Pacific,2019,74.5
+BTN,Bhutan,South-East Asia,2019,74.6
+UZB,Uzbekistan,Europe,2019,74.6
+GRD,Grenada,Americas,2019,74.8
+AZE,Azerbaijan,Europe,2019,74.8
+BGR,Bulgaria,Europe,2019,75.0
+MEX,Mexico,Americas,2019,75.0
+ROU,Romania,Europe,2019,75.5
+CPV,Cabo Verde,Africa,2019,75.6
+BRA,Brazil,Americas,2019,75.6
+LVA,Latvia,Europe,2019,75.7
+SRB,Serbia,Europe,2019,75.9
+ARM,Armenia,Europe,2019,76.0
+LTU,Lithuania,Europe,2019,76.3
+MKD,North Macedonia,Europe,2019,76.3
+HUN,Hungary,Europe,2019,76.3
+ATG,Antigua and Barbuda,Americas,2019,76.5
+DZA,Algeria,Africa,2019,76.5
+TUN,Tunisia,Eastern Mediterranean,2019,76.5
+BRB,Barbados,Americas,2019,76.8
+MNE,Montenegro,Europe,2019,76.8
+URY,Uruguay,Americas,2019,76.9
+BRN,Brunei Darussalam,Western Pacific,2019,77.0
+LKA,Sri Lanka,South-East Asia,2019,77.0
+ARG,Argentina,Americas,2019,77.0
+OMN,Oman,Eastern Mediterranean,2019,77.1
+NIC,Nicaragua,Americas,2019,77.1
+SAU,Saudi Arabia,Eastern Mediterranean,2019,77.2
+IRN,Iran (Islamic Republic of),Eastern Mediterranean,2019,77.3
+CUB,Cuba,Americas,2019,77.5
+SVK,Slovakia,Europe,2019,77.6
+POL,Poland,Europe,2019,77.7
+PSE,"occupied Palestinian territory, including east Jerusalem",Eastern Mediterranean,2019,77.7
+COL,Colombia,Americas,2019,77.9
+BIH,Bosnia and Herzegovina,Europe,2019,78.0
+THA,Thailand,South-East Asia,2019,78.2
+HRV,Croatia,Europe,2019,78.3
+CHN,China,Western Pacific,2019,78.5
+ALB,Albania,Europe,2019,78.5
+TUR,Türkiye,Europe,2019,78.5
+PAN,Panama,Americas,2019,78.7
+LBN,Lebanon,Eastern Mediterranean,2019,78.8
+PER,Peru,Americas,2019,78.8
+ECU,Ecuador,Americas,2019,78.8
+USA,United States of America,Americas,2019,78.8
+EST,Estonia,Europe,2019,78.9
+PRI,Puerto Rico,Americas,2019,78.9
+JOR,Jordan,Eastern Mediterranean,2019,79.1
+CZE,Czechia,Europe,2019,79.1
+MDV,Maldives,South-East Asia,2019,79.3
+BHR,Bahrain,Eastern Mediterranean,2019,80.1
+NZL,New Zealand,Western Pacific,2019,80.1
+CRI,Costa Rica,Americas,2019,80.6
+DEU,Germany,Europe,2019,81.0
+QAT,Qatar,Eastern Mediterranean,2019,81.1
+GBR,United Kingdom of Great Britain and Northern Ireland,Europe,2019,81.2
+DNK,Denmark,Europe,2019,81.3
+GRC,Greece,Europe,2019,81.3
+CHL,Chile,Americas,2019,81.3
+SVN,Slovenia,Europe,2019,81.3
+PRT,Portugal,Europe,2019,81.6
+BEL,Belgium,Europe,2019,81.6
+FIN,Finland,Europe,2019,81.6
+AUT,Austria,Europe,2019,81.6
+CYP,Cyprus,Europe,2019,82.0
+CAN,Canada,Americas,2019,82.0
+IRL,Ireland,Europe,2019,82.1
+MLT,Malta,Europe,2019,82.2
+ISL,Iceland,Europe,2019,82.3
+NLD,Netherlands (Kingdom of the),Europe,2019,82.3
+FRA,France,Europe,2019,82.4
+NOR,Norway,Europe,2019,82.6
+AUS,Australia,Western Pacific,2019,82.6
+SWE,Sweden,Europe,2019,82.6
+ISR,Israel,Europe,2019,82.7
+LUX,Luxembourg,Europe,2019,82.8
+ITA,Italy,Europe,2019,83.0
+ARE,United Arab Emirates,Eastern Mediterranean,2019,83.1
+ESP,Spain,Europe,2019,83.1
+KWT,Kuwait,Eastern Mediterranean,2019,83.3
+CHE,Switzerland,Europe,2019,83.4
+KOR,Republic of Korea,Western Pacific,2019,83.7
+SGP,Singapore,Western Pacific,2019,83.9
+JPN,Japan,Western Pacific,2019,84.2
